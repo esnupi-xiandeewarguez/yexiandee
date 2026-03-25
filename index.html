@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <h1>Appointment Booking Form</h1>
+
+    <form onsubmit="return printSummary()">
+        <!-- this part is for the input of patient's name -->
+        <label for="fname">Patient Name:</label><br>
+        <input type="text" id="fname" required><br><br>
+
+        <!-- this part is for the input of ID numberr -->
+        <label for="idnum">ID Number:</label><br>
+        <input type="text" id="idnum" required><br><br>
+
+        <!-- this part is for letting them choose which service they want -->
+        <label for="service">Service:</label><br>
+        <select id="service">
+            <option value="Dental Check-up">Dental Check-up (PHP 850)</option>
+            <option value="Eye Check-up">Eye Check-up (PHP 900)</option>
+            <option value="Physical Exam">Physical Exam (PHP 800)</option>
+        </select><br><br>
+
+        <!-- ask how many sessions -->
+        <label for="sessions">Sessions (Max of 3):</label><br>
+        <input type="number" id="sessions" min="1" max="3" required><br><br>
+
+        <!-- determine the customer type -->
+        <label for="customerType">Customer Type:</label><br>
+        <select id="customerType">
+            <option value="Regular">Regular</option>
+            <option value="PWD/Senior">PWD/Senior</option>
+        </select><br><br>
+
+        <!-- this if for submission -->
+        <input type="submit" value="Book Appointment">
+
+    </form>
+
+    <h3>APPOINTMENT SUMMARY:</h3>
+    <p id="output"></p>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
